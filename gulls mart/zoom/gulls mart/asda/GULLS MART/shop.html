@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop school supplies at Gulls Mart - Books, Uniforms, Bags, and Stationery. Cash on Delivery available.">
+    <title>Shop - Gulls Mart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🦅 Gulls Mart</h1>
+                    <p class="tagline">Your Trusted School Stationery Store</p>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html" class="active">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="cart.html" class="cart-link">🛒 Cart <span class="cart-count">0</span></a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- COD Banner -->
+    <div class="cod-banner">
+        <div class="container">
+            <p>💰 Cash on Delivery Available - No Online Payment Needed!</p>
+        </div>
+    </div>
+
+    <!-- Shop Page -->
+    <section class="shop-page">
+        <div class="container">
+            <h1 class="page-title">Our Products</h1>
+            
+            <!-- Search + Category Filters -->
+            <div class="category-filters">
+                <input 
+                    type="search" 
+                    id="product-search" 
+                    placeholder="Search products by name or description..." 
+                    style="flex:1; min-width:220px; max-width:420px; padding:0.7rem 1rem; border-radius:999px; border:2px solid var(--light-gray); font-family:'Nunito',sans-serif; font-size:0.95rem;"
+                >
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="books">📘 Books</button>
+                <button class="filter-btn" data-category="uniforms">👕 Uniforms</button>
+                <button class="filter-btn" data-category="bags">🎒 Bags</button>
+                <button class="filter-btn" data-category="stationery">✏️ Stationery</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here -->
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="empty-state" style="display: none;">
+                <p>No products found in this category.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🦅 Gulls Mart</h3>
+                    <p>Your trusted stationery shop in Ichhra, Lahore</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Shop Address</h4>
+                    <p>Shop #15, Ground Floor<br>Bashir Center, Ichhra<br>Lahore, Pakistan</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: <a href="tel:+923001234567">+92 300 1234567</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/923001234567" target="_blank">Order via WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gulls Mart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>

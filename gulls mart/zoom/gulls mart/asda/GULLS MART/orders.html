@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Track your Gulls Mart Cash on Delivery orders by phone and order ID.">
+    <title>My Orders - Gulls Mart</title>
+    <meta name="theme-color" content="#7b1f29">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🦅 Gulls Mart</h1>
+                    <p class="tagline">Your Trusted School Stationery Store</p>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="orders.html" class="active">My Orders</a></li>
+                        <li><a href="cart.html" class="cart-link">🛒 Cart <span class="cart-count">0</span></a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- COD Banner -->
+    <div class="cod-banner">
+        <div class="container">
+            <p>💰 Cash on Delivery Available - Track your orders below.</p>
+        </div>
+    </div>
+
+    <!-- My Orders Page -->
+    <section class="cart-page">
+        <div class="container">
+            <h1 class="page-title">My Orders</h1>
+
+            <div class="checkout-content">
+                <div class="checkout-form-section">
+                    <div class="form-card">
+                        <h2>Find Your Orders</h2>
+                        <form id="orders-search-form">
+                            <div class="form-group">
+                                <label for="orders-phone">Phone Number used at checkout *</label>
+                                <input type="tel" id="orders-phone" name="phone" required placeholder="03XX-XXXXXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="orders-id">Order ID (optional)</label>
+                                <input type="text" id="orders-id" name="orderId" placeholder="GM-XXXXXXXX-ABCD">
+                                <p class="admin-help-text">Leave empty to see all orders for this phone number.</p>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Search Orders</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="checkout-summary">
+                    <div class="summary-card">
+                        <h3>Your Orders</h3>
+                        <div id="orders-results">
+                            <p style="color: var(--gray); font-size: 0.95rem;">
+                                Enter your phone number to see your Cash on Delivery orders placed from this device.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🦅 Gulls Mart</h3>
+                    <p>Your trusted stationery shop in Ichhra, Lahore</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Shop Address</h4>
+                    <p>Shop #15, Ground Floor<br>Bashir Center, Ichhra<br>Lahore, Pakistan</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: <a href="tel:+923001234567">+92 300 1234567</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/923001234567" target="_blank">Order via WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gulls Mart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/orders.js"></script>
+</body>
+</html>
+
